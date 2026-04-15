@@ -109,3 +109,9 @@ docker run --rm --entrypoint pytest robots-lint -q
 ## License
 
 MIT © 2026 SEN 合同会社
+
+<!-- sen-publish:links -->
+## Links
+
+- 📝 dev.to: https://dev.to/sendotltd/pythons-urllibrobotparser-is-subtly-wrong-and-why-that-matters-for-seo-41kn
+<!-- /sen-publish:links -->
