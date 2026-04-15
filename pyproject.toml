@@ -1,0 +1,48 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "robots-lint"
+version = "0.1.0"
+description = "A robots.txt linter and RFC 9309 tester that catches edge cases Python's urllib.robotparser gets wrong"
+readme = "README.md"
+license = { file = "LICENSE" }
+authors = [
+    { name = "SEN 合同会社" }
+]
+requires-python = ">=3.10"
+keywords = ["robots", "seo", "cli", "linter", "rfc9309"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Internet :: WWW/HTTP",
+    "Topic :: Utilities",
+]
+dependencies = [
+    "httpx>=0.27,<1.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+]
+
+[project.scripts]
+robots-lint = "robots_lint.cli:main"
+
+[project.urls]
+Homepage = "https://github.com/sen-ltd/robots-lint"
+Issues = "https://github.com/sen-ltd/robots-lint/issues"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

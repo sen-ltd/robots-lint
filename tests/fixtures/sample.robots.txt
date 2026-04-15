@@ -1,0 +1,18 @@
+# sample robots.txt with deliberately tricky edge cases
+Sitemap: https://example.com/sitemap.xml
+
+User-agent: *bot
+Disallow: /admin
+Disallow: /wiki/
+Allow: /wiki/draft$
+
+User-agent: Googlebot
+Disallow: /private/
+Allow: /private/public/
+Crawl-delay: 5
+
+User-agent: BingBot
+Disallow:
+Host: example.com
+
+RequestRate: 1/10s
